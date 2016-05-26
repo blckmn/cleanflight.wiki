@@ -13,3 +13,9 @@ https://github.com/cleanflight/cleanflight/tree/master/docs
 PDF manuals can be downloaded for each version, see the releases page, here:
 
 https://github.com/cleanflight/cleanflight/releases
+
+## Support Forum
+
+Please use the RC Groups forum thread for support questions 
+
+http://www.rcgroups.com/forums/showthread.php?t=2249574
